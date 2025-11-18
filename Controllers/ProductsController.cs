@@ -23,20 +23,28 @@ namespace EcommerceProductCatalog.Controllers
         [HttpGet("{id}")]
         public async Task<ActionResult<Product>> GetProduct(int id)
         {
-            var product = await _productService.GetProductByIdAsync(id);
-            if (product == null)
+            try
             {
-                return NotFound();
+                if (id <= 0)
+                    return BadRequest("Invalid product ID.");
+
+                var product = await _productService.GetProductByIdAsync(id);
+
+                if (product == null)
+                    return NotFound($"Product with ID {id} not found.");
+
+                return Ok(product);
             }
-            return Ok(product);
+            catch (Exception ex)
+            {
+                Console.WriteLine($"Error fetching product {id}: {ex.Message}");
+
+                return StatusCode(500, "An error occurred while fetching the product.");
+            }
         }
 
         [HttpGet]
-        public async Task<IActionResult> GetProducts(
-    [FromQuery] string? category,
-    [FromQuery] string? search,
-    [FromQuery] decimal? minPrice,
-    [FromQuery] decimal? maxPrice)
+        public async Task<IActionResult> GetProducts( [FromQuery] string? category, [FromQuery] string? search,  [FromQuery] decimal? minPrice, [FromQuery] decimal? maxPrice)
         {
             try
             {

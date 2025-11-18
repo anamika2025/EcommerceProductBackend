@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "8DPuKIN4lNFRbQNmbXh3XUB2NZ+ZVo8MzypncGo2t28=",
+  "Hash": "0TIl0b2bwWxPwqbZ9CqKLykoSz3dp0I5sdG1Fa3BZuE=",
   "Source": "EcommerceProductCatalog",
   "BasePath": "_content/EcommerceProductCatalog",
   "Mode": "Default",
@@ -120,6 +120,27 @@
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\images\\hoodie.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\Hosho-digital.webp",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/Hosho-digital#[.{fingerprint}]?.webp",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "7gkj2hyaxa",
+      "Integrity": "uUvylLWlG0D+Ua20ZmaorU5s8h1pSZnbOjb+egpHLUc=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\Hosho-digital.webp"
     },
     {
       "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\keyboard.jpg",
@@ -698,6 +719,88 @@
         {
           "Name": "integrity",
           "Value": "sha256-CBkuQfoQJbaqyo4JZXY9goHmwXtoXHA5rElWYU3DQvY="
+        }
+      ]
+    },
+    {
+      "Route": "images/Hosho-digital.7gkj2hyaxa.webp",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\Hosho-digital.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "794"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uUvylLWlG0D+Ua20ZmaorU5s8h1pSZnbOjb+egpHLUc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 10:49:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "7gkj2hyaxa"
+        },
+        {
+          "Name": "label",
+          "Value": "images/Hosho-digital.webp"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-uUvylLWlG0D+Ua20ZmaorU5s8h1pSZnbOjb+egpHLUc="
+        }
+      ]
+    },
+    {
+      "Route": "images/Hosho-digital.webp",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\Hosho-digital.webp",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "794"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/webp"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uUvylLWlG0D+Ua20ZmaorU5s8h1pSZnbOjb+egpHLUc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 10:49:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-uUvylLWlG0D+Ua20ZmaorU5s8h1pSZnbOjb+egpHLUc="
         }
       ]
     },

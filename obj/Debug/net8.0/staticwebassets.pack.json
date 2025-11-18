@@ -1,6 +1,10 @@
 {
   "Files": [
     {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\Hosho-digital.webp",
+      "PackagePath": "staticwebassets\\images\\Hosho-digital.webp"
+    },
+    {
       "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\backpack.jpg",
       "PackagePath": "staticwebassets\\images\\backpack.jpg"
     },

@@ -40,7 +40,6 @@ namespace EcommerceProductCatalog.Services.Repository
                 if (product == null)
                     return null;
 
-                // convert image path to full URL
                 string baseUrl = "https://localhost:7103/";
 
                 if (!string.IsNullOrEmpty(product.ImageUrl) &&

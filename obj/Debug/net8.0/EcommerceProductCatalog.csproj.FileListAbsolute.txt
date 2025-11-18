@@ -147,3 +147,4 @@ E:\Task(18Nov2025)\EcommerceProductCatalog\EcommerceProductCatalog\obj\Debug\net
 E:\Task(18Nov2025)\EcommerceProductCatalog\EcommerceProductCatalog\obj\Debug\net8.0\EcommerceProductCatalog.genruntimeconfig.cache
 E:\Task(18Nov2025)\EcommerceProductCatalog\EcommerceProductCatalog\obj\Debug\net8.0\ref\EcommerceProductCatalog.dll
 E:\Task(18Nov2025)\EcommerceProductCatalog\EcommerceProductCatalog\bin\Debug\net8.0\EcommerceProductCatalog.staticwebassets.runtime.json
+E:\Task(18Nov2025)\EcommerceProductCatalog\EcommerceProductCatalog\obj\Debug\net8.0\EcommerceProductCatalog.sourcelink.json

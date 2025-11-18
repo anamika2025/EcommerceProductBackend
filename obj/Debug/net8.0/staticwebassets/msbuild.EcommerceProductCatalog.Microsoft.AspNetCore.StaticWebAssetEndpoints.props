@@ -60,6 +60,18 @@
       <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-CBkuQfoQJbaqyo4JZXY9goHmwXtoXHA5rElWYU3DQvY="}]]]></EndpointProperties>
       <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"17105"},{"Name":"Content-Type","Value":"image/jpeg"},{"Name":"ETag","Value":"\u0022CBkuQfoQJbaqyo4JZXY9goHmwXtoXHA5rElWYU3DQvY=\u0022"},{"Name":"Last-Modified","Value":"Tue, 18 Nov 2025 09:56:32 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/EcommerceProductCatalog/images/Hosho-digital.7gkj2hyaxa.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Hosho-digital.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"7gkj2hyaxa"},{"Name":"integrity","Value":"sha256-uUvylLWlG0D\u002BUa20ZmaorU5s8h1pSZnbOjb\u002BegpHLUc="},{"Name":"label","Value":"_content/EcommerceProductCatalog/images/Hosho-digital.webp"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"794"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022uUvylLWlG0D\u002BUa20ZmaorU5s8h1pSZnbOjb\u002BegpHLUc=\u0022"},{"Name":"Last-Modified","Value":"Tue, 18 Nov 2025 10:49:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
+    <StaticWebAssetEndpoint Include="_content/EcommerceProductCatalog/images/Hosho-digital.webp">
+      <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\Hosho-digital.webp'))</AssetFile>
+      <Selectors><![CDATA[[]]]></Selectors>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-uUvylLWlG0D\u002BUa20ZmaorU5s8h1pSZnbOjb\u002BegpHLUc="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=3600, must-revalidate"},{"Name":"Content-Length","Value":"794"},{"Name":"Content-Type","Value":"image/webp"},{"Name":"ETag","Value":"\u0022uUvylLWlG0D\u002BUa20ZmaorU5s8h1pSZnbOjb\u002BegpHLUc=\u0022"},{"Name":"Last-Modified","Value":"Tue, 18 Nov 2025 10:49:56 GMT"}]]]></ResponseHeaders>
+    </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/EcommerceProductCatalog/images/keyboard.8k8wxfrb6e.jpg">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\images\keyboard.jpg'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>

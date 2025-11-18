@@ -3,6 +3,7 @@ wwwroot\images\book.jpeg
 wwwroot\images\book.jpg
 wwwroot\images\cookbook.jpg
 wwwroot\images\hoodie.jpg
+wwwroot\images\Hosho-digital.webp
 wwwroot\images\keyboard.jpg
 wwwroot\images\lamps.jpg
 wwwroot\images\mouse.jpg
