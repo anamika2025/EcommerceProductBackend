@@ -1,0 +1,77 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\backpack.jpg",
+      "PackagePath": "staticwebassets\\images\\backpack.jpg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\book.jpeg",
+      "PackagePath": "staticwebassets\\images\\book.jpeg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\book.jpg",
+      "PackagePath": "staticwebassets\\images\\book.jpg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\cookbook.jpg",
+      "PackagePath": "staticwebassets\\images\\cookbook.jpg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\hoodie.jpg",
+      "PackagePath": "staticwebassets\\images\\hoodie.jpg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\keyboard.jpg",
+      "PackagePath": "staticwebassets\\images\\keyboard.jpg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\lamps.jpg",
+      "PackagePath": "staticwebassets\\images\\lamps.jpg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\mouse.jpg",
+      "PackagePath": "staticwebassets\\images\\mouse.jpg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\shoes.jpg",
+      "PackagePath": "staticwebassets\\images\\shoes.jpg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\smartphone.jpg",
+      "PackagePath": "staticwebassets\\images\\smartphone.jpg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\speaker.jpg",
+      "PackagePath": "staticwebassets\\images\\speaker.jpg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\tablet.jpg",
+      "PackagePath": "staticwebassets\\images\\tablet.jpg"
+    },
+    {
+      "Id": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\tshirt.jpg",
+      "PackagePath": "staticwebassets\\images\\tshirt.jpg"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EcommerceProductCatalog.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.EcommerceProductCatalog.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.EcommerceProductCatalog.props",
+      "PackagePath": "build\\EcommerceProductCatalog.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.EcommerceProductCatalog.props",
+      "PackagePath": "buildMultiTargeting\\EcommerceProductCatalog.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.EcommerceProductCatalog.props",
+      "PackagePath": "buildTransitive\\EcommerceProductCatalog.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

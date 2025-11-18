@@ -1,0 +1,1361 @@
+{
+  "Version": 1,
+  "Hash": "8DPuKIN4lNFRbQNmbXh3XUB2NZ+ZVo8MzypncGo2t28=",
+  "Source": "EcommerceProductCatalog",
+  "BasePath": "_content/EcommerceProductCatalog",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [
+    {
+      "Name": "EcommerceProductCatalog\\wwwroot",
+      "Source": "EcommerceProductCatalog",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "Pattern": "**"
+    }
+  ],
+  "Assets": [
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\backpack.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/backpack#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yosdbfstfa",
+      "Integrity": "fqbiCYVODrSFMCdLjdi1OEuwdQiMMBwiTv4pHUGY9Oo=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\backpack.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\book.jpeg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/book#[.{fingerprint}]?.jpeg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "j1yr37z4p4",
+      "Integrity": "F3SMiXm1C/lhzdCYCooU4lPQmpFZJXsJsLvZgOVTDB4=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\book.jpeg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\book.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/book#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "pvht5bo1tr",
+      "Integrity": "xfAaOD0FiS5eCy1QxvNFJeWfjELbW/b4GwYYtnrbriU=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\book.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\cookbook.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/cookbook#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "9m5ilpjmdr",
+      "Integrity": "Dyp+z6GWGNmgCHNs82P4KJtVVfz6pD0hELhivfI2Im0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\cookbook.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\hoodie.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/hoodie#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "cnnlgb6cap",
+      "Integrity": "CBkuQfoQJbaqyo4JZXY9goHmwXtoXHA5rElWYU3DQvY=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\hoodie.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\keyboard.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/keyboard#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "8k8wxfrb6e",
+      "Integrity": "qD+a0gic/bioYDPmznkpjdWzoPdKW1cEnRUOMFO/YWE=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\keyboard.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\lamps.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/lamps#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "fjl4dbb7t2",
+      "Integrity": "9RC8m6LXw7K6CBALOLwpcCWIfRRVzNl1DPB6+xJIPS0=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\lamps.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\mouse.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/mouse#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "s7ytelnhg7",
+      "Integrity": "eES0b2J+bAEsoFtAtc5z6VA5yoTBqisOerEyckIDeis=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\mouse.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\shoes.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/shoes#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "2c4m5zkp50",
+      "Integrity": "ji9FB7Bgx5y79nBqcofc1UOJUG120+UbpS7eXdb8juw=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\shoes.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\smartphone.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/smartphone#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "yf409mgjr6",
+      "Integrity": "fpfjfJU+h1cat8aV61YlQVQ2k038t00W97CtEnTTRAg=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\smartphone.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\speaker.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/speaker#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "px3k392x7d",
+      "Integrity": "7Vc6L3/V5F4ssa8mKUvMBa+ZdlHDTTgrTSMrmEWi5+g=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\speaker.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\tablet.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/tablet#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "nt9k8wtxsy",
+      "Integrity": "uwYv2EDL9UtXh0Lprr6rarhOkP20n2FICL1DmW/tP5E=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\tablet.jpg"
+    },
+    {
+      "Identity": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\tshirt.jpg",
+      "SourceId": "EcommerceProductCatalog",
+      "SourceType": "Discovered",
+      "ContentRoot": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\",
+      "BasePath": "_content/EcommerceProductCatalog",
+      "RelativePath": "images/tshirt#[.{fingerprint}]?.jpg",
+      "AssetKind": "All",
+      "AssetMode": "All",
+      "AssetRole": "Primary",
+      "AssetMergeBehavior": "",
+      "AssetMergeSource": "",
+      "RelatedAsset": "",
+      "AssetTraitName": "",
+      "AssetTraitValue": "",
+      "Fingerprint": "j5gt7csqwm",
+      "Integrity": "+bG3Ph3uWKPXEu+6E4selsPSQN58AG+JG31zxYykhIM=",
+      "CopyToOutputDirectory": "Never",
+      "CopyToPublishDirectory": "PreserveNewest",
+      "OriginalItemSpec": "wwwroot\\images\\tshirt.jpg"
+    }
+  ],
+  "Endpoints": [
+    {
+      "Route": "images/backpack.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\backpack.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17545"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fqbiCYVODrSFMCdLjdi1OEuwdQiMMBwiTv4pHUGY9Oo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:57:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fqbiCYVODrSFMCdLjdi1OEuwdQiMMBwiTv4pHUGY9Oo="
+        }
+      ]
+    },
+    {
+      "Route": "images/backpack.yosdbfstfa.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\backpack.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17545"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fqbiCYVODrSFMCdLjdi1OEuwdQiMMBwiTv4pHUGY9Oo=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:57:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yosdbfstfa"
+        },
+        {
+          "Name": "label",
+          "Value": "images/backpack.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fqbiCYVODrSFMCdLjdi1OEuwdQiMMBwiTv4pHUGY9Oo="
+        }
+      ]
+    },
+    {
+      "Route": "images/book.j1yr37z4p4.jpeg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\book.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17772"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"F3SMiXm1C/lhzdCYCooU4lPQmpFZJXsJsLvZgOVTDB4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 08:51:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "j1yr37z4p4"
+        },
+        {
+          "Name": "label",
+          "Value": "images/book.jpeg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-F3SMiXm1C/lhzdCYCooU4lPQmpFZJXsJsLvZgOVTDB4="
+        }
+      ]
+    },
+    {
+      "Route": "images/book.jpeg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\book.jpeg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17772"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"F3SMiXm1C/lhzdCYCooU4lPQmpFZJXsJsLvZgOVTDB4=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 08:51:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-F3SMiXm1C/lhzdCYCooU4lPQmpFZJXsJsLvZgOVTDB4="
+        }
+      ]
+    },
+    {
+      "Route": "images/book.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\book.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13215"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xfAaOD0FiS5eCy1QxvNFJeWfjELbW/b4GwYYtnrbriU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:57:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-xfAaOD0FiS5eCy1QxvNFJeWfjELbW/b4GwYYtnrbriU="
+        }
+      ]
+    },
+    {
+      "Route": "images/book.pvht5bo1tr.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\book.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "13215"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"xfAaOD0FiS5eCy1QxvNFJeWfjELbW/b4GwYYtnrbriU=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:57:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "pvht5bo1tr"
+        },
+        {
+          "Name": "label",
+          "Value": "images/book.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-xfAaOD0FiS5eCy1QxvNFJeWfjELbW/b4GwYYtnrbriU="
+        }
+      ]
+    },
+    {
+      "Route": "images/cookbook.9m5ilpjmdr.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\cookbook.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "49841"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Dyp+z6GWGNmgCHNs82P4KJtVVfz6pD0hELhivfI2Im0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:56:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "9m5ilpjmdr"
+        },
+        {
+          "Name": "label",
+          "Value": "images/cookbook.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-Dyp+z6GWGNmgCHNs82P4KJtVVfz6pD0hELhivfI2Im0="
+        }
+      ]
+    },
+    {
+      "Route": "images/cookbook.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\cookbook.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "49841"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"Dyp+z6GWGNmgCHNs82P4KJtVVfz6pD0hELhivfI2Im0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:56:48 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-Dyp+z6GWGNmgCHNs82P4KJtVVfz6pD0hELhivfI2Im0="
+        }
+      ]
+    },
+    {
+      "Route": "images/hoodie.cnnlgb6cap.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\hoodie.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17105"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CBkuQfoQJbaqyo4JZXY9goHmwXtoXHA5rElWYU3DQvY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:56:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "cnnlgb6cap"
+        },
+        {
+          "Name": "label",
+          "Value": "images/hoodie.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-CBkuQfoQJbaqyo4JZXY9goHmwXtoXHA5rElWYU3DQvY="
+        }
+      ]
+    },
+    {
+      "Route": "images/hoodie.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\hoodie.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "17105"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"CBkuQfoQJbaqyo4JZXY9goHmwXtoXHA5rElWYU3DQvY=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:56:32 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-CBkuQfoQJbaqyo4JZXY9goHmwXtoXHA5rElWYU3DQvY="
+        }
+      ]
+    },
+    {
+      "Route": "images/keyboard.8k8wxfrb6e.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\keyboard.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21689"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qD+a0gic/bioYDPmznkpjdWzoPdKW1cEnRUOMFO/YWE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:56:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "8k8wxfrb6e"
+        },
+        {
+          "Name": "label",
+          "Value": "images/keyboard.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-qD+a0gic/bioYDPmznkpjdWzoPdKW1cEnRUOMFO/YWE="
+        }
+      ]
+    },
+    {
+      "Route": "images/keyboard.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\keyboard.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21689"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"qD+a0gic/bioYDPmznkpjdWzoPdKW1cEnRUOMFO/YWE=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:56:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-qD+a0gic/bioYDPmznkpjdWzoPdKW1cEnRUOMFO/YWE="
+        }
+      ]
+    },
+    {
+      "Route": "images/lamps.fjl4dbb7t2.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\lamps.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2542"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9RC8m6LXw7K6CBALOLwpcCWIfRRVzNl1DPB6+xJIPS0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:00:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "fjl4dbb7t2"
+        },
+        {
+          "Name": "label",
+          "Value": "images/lamps.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-9RC8m6LXw7K6CBALOLwpcCWIfRRVzNl1DPB6+xJIPS0="
+        }
+      ]
+    },
+    {
+      "Route": "images/lamps.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\lamps.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "2542"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"9RC8m6LXw7K6CBALOLwpcCWIfRRVzNl1DPB6+xJIPS0=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:00:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-9RC8m6LXw7K6CBALOLwpcCWIfRRVzNl1DPB6+xJIPS0="
+        }
+      ]
+    },
+    {
+      "Route": "images/mouse.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\mouse.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9740"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eES0b2J+bAEsoFtAtc5z6VA5yoTBqisOerEyckIDeis=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:55:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-eES0b2J+bAEsoFtAtc5z6VA5yoTBqisOerEyckIDeis="
+        }
+      ]
+    },
+    {
+      "Route": "images/mouse.s7ytelnhg7.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\mouse.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "9740"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"eES0b2J+bAEsoFtAtc5z6VA5yoTBqisOerEyckIDeis=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:55:37 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "s7ytelnhg7"
+        },
+        {
+          "Name": "label",
+          "Value": "images/mouse.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-eES0b2J+bAEsoFtAtc5z6VA5yoTBqisOerEyckIDeis="
+        }
+      ]
+    },
+    {
+      "Route": "images/shoes.2c4m5zkp50.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\shoes.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4868"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ji9FB7Bgx5y79nBqcofc1UOJUG120+UbpS7eXdb8juw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 08:50:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "2c4m5zkp50"
+        },
+        {
+          "Name": "label",
+          "Value": "images/shoes.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-ji9FB7Bgx5y79nBqcofc1UOJUG120+UbpS7eXdb8juw="
+        }
+      ]
+    },
+    {
+      "Route": "images/shoes.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\shoes.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "4868"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"ji9FB7Bgx5y79nBqcofc1UOJUG120+UbpS7eXdb8juw=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 08:50:43 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-ji9FB7Bgx5y79nBqcofc1UOJUG120+UbpS7eXdb8juw="
+        }
+      ]
+    },
+    {
+      "Route": "images/smartphone.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\smartphone.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31087"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fpfjfJU+h1cat8aV61YlQVQ2k038t00W97CtEnTTRAg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:55:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-fpfjfJU+h1cat8aV61YlQVQ2k038t00W97CtEnTTRAg="
+        }
+      ]
+    },
+    {
+      "Route": "images/smartphone.yf409mgjr6.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\smartphone.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "31087"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"fpfjfJU+h1cat8aV61YlQVQ2k038t00W97CtEnTTRAg=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:55:20 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "yf409mgjr6"
+        },
+        {
+          "Name": "label",
+          "Value": "images/smartphone.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-fpfjfJU+h1cat8aV61YlQVQ2k038t00W97CtEnTTRAg="
+        }
+      ]
+    },
+    {
+      "Route": "images/speaker.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\speaker.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21804"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7Vc6L3/V5F4ssa8mKUvMBa+ZdlHDTTgrTSMrmEWi5+g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:55:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-7Vc6L3/V5F4ssa8mKUvMBa+ZdlHDTTgrTSMrmEWi5+g="
+        }
+      ]
+    },
+    {
+      "Route": "images/speaker.px3k392x7d.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\speaker.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "21804"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"7Vc6L3/V5F4ssa8mKUvMBa+ZdlHDTTgrTSMrmEWi5+g=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:55:01 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "px3k392x7d"
+        },
+        {
+          "Name": "label",
+          "Value": "images/speaker.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-7Vc6L3/V5F4ssa8mKUvMBa+ZdlHDTTgrTSMrmEWi5+g="
+        }
+      ]
+    },
+    {
+      "Route": "images/tablet.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\tablet.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23860"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uwYv2EDL9UtXh0Lprr6rarhOkP20n2FICL1DmW/tP5E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:54:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-uwYv2EDL9UtXh0Lprr6rarhOkP20n2FICL1DmW/tP5E="
+        }
+      ]
+    },
+    {
+      "Route": "images/tablet.nt9k8wtxsy.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\tablet.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "23860"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"uwYv2EDL9UtXh0Lprr6rarhOkP20n2FICL1DmW/tP5E=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:54:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "nt9k8wtxsy"
+        },
+        {
+          "Name": "label",
+          "Value": "images/tablet.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-uwYv2EDL9UtXh0Lprr6rarhOkP20n2FICL1DmW/tP5E="
+        }
+      ]
+    },
+    {
+      "Route": "images/tshirt.j5gt7csqwm.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\tshirt.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32458"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+bG3Ph3uWKPXEu+6E4selsPSQN58AG+JG31zxYykhIM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:52:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "j5gt7csqwm"
+        },
+        {
+          "Name": "label",
+          "Value": "images/tshirt.jpg"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-+bG3Ph3uWKPXEu+6E4selsPSQN58AG+JG31zxYykhIM="
+        }
+      ]
+    },
+    {
+      "Route": "images/tshirt.jpg",
+      "AssetFile": "E:\\Task(18Nov2025)\\EcommerceProductCatalog\\EcommerceProductCatalog\\wwwroot\\images\\tshirt.jpg",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "32458"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "image/jpeg"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"+bG3Ph3uWKPXEu+6E4selsPSQN58AG+JG31zxYykhIM=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Tue, 18 Nov 2025 09:52:40 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=3600, must-revalidate"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "integrity",
+          "Value": "sha256-+bG3Ph3uWKPXEu+6E4selsPSQN58AG+JG31zxYykhIM="
+        }
+      ]
+    }
+  ]
+}

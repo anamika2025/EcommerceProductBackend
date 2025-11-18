@@ -1,0 +1,13 @@
+wwwroot\images\backpack.jpg
+wwwroot\images\book.jpeg
+wwwroot\images\book.jpg
+wwwroot\images\cookbook.jpg
+wwwroot\images\hoodie.jpg
+wwwroot\images\keyboard.jpg
+wwwroot\images\lamps.jpg
+wwwroot\images\mouse.jpg
+wwwroot\images\shoes.jpg
+wwwroot\images\smartphone.jpg
+wwwroot\images\speaker.jpg
+wwwroot\images\tablet.jpg
+wwwroot\images\tshirt.jpg
